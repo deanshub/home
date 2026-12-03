@@ -141,6 +141,7 @@ services:
 ### Network & Security
 
 - **Pi-hole** - Network-wide ad blocker and DNS server
+- **AdGuard Home** - Alternative to Pi-hole (network-wide ad blocker and DNS server)
 
 ## Configuration
 
